@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "author": "Abdullaev Mardonbek (EEAIR-25)",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 230, "left": -200, "attrs": { "value": "750" } },
+    { "type": "wokwi-potentiometer", "id": "pot2", "top": 230, "left": -90, "attrs": { "value": "205" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 110, "left": 150, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 70, "left": 150, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led1", "top": 65, "left": 310, "attrs": { "color": "green", "label": "NORMAL" } },
+    { "type": "wokwi-led", "id": "led2", "top": 25, "left": 260, "attrs": { "color": "red", "label": "FAULT" } },
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": 190, "left": 170, "attrs": { "color": "yellow", "label": "NOISE" } }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "pot1:SIG", "esp:D34", "orange", [ "v20", "h-40", "v-260", "h0" ] ],
+    [ "pot2:SIG", "esp:D35", "violet", [ "v30", "h-170", "v-260", "h0" ] ],
+    [ "pot1:GND", "esp:GND.2", "black", [ "v10", "h0" ] ],
+    [ "pot2:GND", "esp:GND.2", "black", [ "v10", "h0" ] ],
+    [ "pot1:VCC", "esp:3V3", "red", [ "v40", "h0" ] ],
+    [ "pot2:VCC", "esp:3V3", "red", [ "v40", "h0" ] ],
+    [ "esp:D18", "r1:1", "green", [ "h0" ] ],
+    [ "r1:2", "led1:A", "green", [ "h0" ] ],
+    [ "led1:C", "esp:GND.1", "black", [ "v0" ] ],
+    [ "esp:D19", "r2:1", "red", [ "h0" ] ],
+    [ "r2:2", "led2:A", "red", [ "h0" ] ],
+    [ "led2:C", "esp:GND.1", "black", [ "v0" ] ],
+    [ "btn1:1.l", "esp:D4", "blue", [ "h0" ] ],
+    [ "btn1:2.l", "esp:GND.1", "black", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
