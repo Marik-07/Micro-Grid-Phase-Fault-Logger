@@ -1,0 +1,9 @@
+# Wokwi Library Manager file
+#
+# This project does NOT need any external library.
+# It only uses the built-in ESP32 Arduino core functions:
+#   analogRead(), analogReadResolution(), analogSetAttenuation(),
+#   digitalWrite(), digitalRead(), millis(), micros(), Serial
+# and the standard C math library (math.h: sqrtf, sinf, lroundf).
+#
+# Leave this file as it is (only comments). Wokwi will not install anything.
