@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 360" font-family="Arial, Helvetica, sans-serif">
+<rect width="1050" height="360" fill="#fff"/>
+<text x="525" y="26" text-anchor="middle" font-size="14">Rolling RMS window experiment - SIMULATION results (Wokwi run, seed 20261204), not hardware measurements</text>
+<g font-size="14" text-anchor="middle"><text x="175" y="62">Sag detection time (ms) - lower is better</text><text x="525" y="62">False alarms (spikes + notches) - lower is better</text><text x="875" y="62">Short 150 ms sags detected (of 5) - higher is better</text></g>
+<g stroke="#333"><path d="M40 310 H320 M390 310 H670 M740 310 H1020"/></g>
+<g id="bars">
+<rect x="55" y="292" width="50" height="18" fill="#9e9e9e"/><rect x="120" y="272" width="50" height="38" fill="#1e88e5"/><rect x="185" y="240" width="50" height="70" fill="#9e9e9e"/><rect x="250" y="178" width="50" height="132" fill="#9e9e9e"/>
+<rect x="405" y="100" width="50" height="210" fill="#9e9e9e"/><rect x="470" y="309" width="50" height="1" fill="#1e88e5"/><rect x="535" y="309" width="50" height="1" fill="#9e9e9e"/><rect x="600" y="309" width="50" height="1" fill="#9e9e9e"/>
+<rect x="755" y="100" width="50" height="210" fill="#9e9e9e"/><rect x="820" y="100" width="50" height="210" fill="#1e88e5"/><rect x="885" y="309" width="50" height="1" fill="#9e9e9e"/><rect x="950" y="309" width="50" height="1" fill="#9e9e9e"/>
+</g>
+<g font-size="14" text-anchor="middle" font-weight="bold">
+<text x="80" y="286">66</text><text x="145" y="266">140</text><text x="210" y="234">256</text><text x="275" y="172">484</text>
+<text x="430" y="94">20</text><text x="495" y="302">0</text><text x="560" y="302">0</text><text x="625" y="302">0</text>
+<text x="780" y="94">5</text><text x="845" y="94">5</text><text x="910" y="302">0</text><text x="975" y="302">0</text>
+</g>
+<g font-size="13" text-anchor="middle">
+<text x="80" y="330">100 ms</text><text x="145" y="330">250 ms</text><text x="210" y="330">500 ms</text><text x="275" y="330">1000 ms</text>
+<text x="430" y="330">100 ms</text><text x="495" y="330">250 ms</text><text x="560" y="330">500 ms</text><text x="625" y="330">1000 ms</text>
+<text x="780" y="330">100 ms</text><text x="845" y="330">250 ms</text><text x="910" y="330">500 ms</text><text x="975" y="330">1000 ms</text>
+</g>
+<text x="525" y="352" text-anchor="middle" font-size="12" fill="#555">Blue = 250 ms window (best balance in this simulated test). Detection-time bars are drawn to scale (484 ms = 132 px).</text>
+</svg>

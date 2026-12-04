@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" font-family="Arial, Helvetica, sans-serif">
+<rect width="1000" height="620" fill="#fff"/>
+<text x="500" y="34" text-anchor="middle" font-size="22" font-weight="bold">Micro-Grid Phase Fault Logger - Wokwi circuit (ESP32 DevKit V1)</text>
+<text x="500" y="58" text-anchor="middle" font-size="13" fill="#555">Low-voltage educational simulation: potentiometers replace the ZMPT101B and ACS712 sensor outputs</text>
+<g fill="none" stroke-width="3" stroke-linejoin="round">
+<path d="M110 220 V250 H230 V200 H390" stroke="#f5a623"/>
+<path d="M110 440 V470 H260 V240 H390" stroke="#b04fd0"/>
+<path d="M80 220 V260 H300 V430 H390" stroke="#000"/>
+<path d="M80 440 V490 H300 V430" stroke="#000"/>
+<path d="M140 220 V275 H330 V545 H660 V460 H610" stroke="#e53935"/>
+<path d="M140 440 V510 H330" stroke="#e53935"/>
+<path d="M610 160 H700 M760 160 H830" stroke="#e53935"/>
+<path d="M610 195 H700 M760 195 H830" stroke="#2e7d32"/>
+<path d="M854 160 H940 V380 H610 M854 195 H940" stroke="#000"/>
+<path d="M610 300 H730" stroke="#1e3cff"/>
+<path d="M730 330 H700 V380" stroke="#000"/>
+</g>
+<rect x="390" y="90" width="220" height="400" rx="14" fill="#2b2b2b"/>
+<text x="500" y="125" text-anchor="middle" font-size="20" font-weight="bold" fill="#fff">ESP32</text>
+<text x="500" y="148" text-anchor="middle" font-size="15" fill="#fff">DevKit V1</text>
+<g fill="#d4af37"><circle cx="390" cy="200" r="6"/><circle cx="390" cy="240" r="6"/><circle cx="390" cy="430" r="6"/><circle cx="610" cy="160" r="6"/><circle cx="610" cy="195" r="6"/><circle cx="610" cy="300" r="6"/><circle cx="610" cy="380" r="6"/><circle cx="610" cy="460" r="6"/><circle cx="610" cy="120" r="6"/></g>
+<g font-size="13" fill="#fff"><text x="402" y="205">D34 (ADC1_CH6)</text><text x="402" y="245">D35 (ADC1_CH7)</text><text x="402" y="435">GND.2</text></g>
+<g font-size="13" fill="#fff" text-anchor="end"><text x="598" y="125">TX0/RX0</text><text x="598" y="165">D19</text><text x="598" y="200">D18</text><text x="598" y="305">D4</text><text x="598" y="385">GND.1</text><text x="598" y="465">3V3</text></g>
+<g id="pot"><rect x="50" y="130" width="120" height="90" rx="8" fill="#1f4e79"/><circle cx="110" cy="168" r="28" fill="#ddd" stroke="#fff" stroke-width="3"/><g fill="#d4af37"><circle cx="80" cy="208" r="5"/><circle cx="110" cy="208" r="5"/><circle cx="140" cy="208" r="5"/></g><g font-size="10" fill="#fff" text-anchor="middle"><text x="80" y="198">GND</text><text x="110" y="198">SIG</text><text x="140" y="198">VCC</text></g></g>
+<use href="#pot" y="220"/>
+<g text-anchor="middle"><text x="110" y="105" font-size="15" font-weight="bold">POT 1 = voltage sensor</text><text x="110" y="122" font-size="12" fill="#444">simulates ZMPT101B OUT</text><text x="110" y="325" font-size="15" font-weight="bold">POT 2 = current sensor</text><text x="110" y="342" font-size="12" fill="#444">simulates ACS712 OUT</text></g>
+<g fill="#e8d3a0" stroke="#000"><rect x="700" y="152" width="60" height="16"/><rect x="700" y="187" width="60" height="16"/></g>
+<g font-size="12" text-anchor="middle"><text x="730" y="146">220 Ω</text><text x="730" y="222">220 Ω</text></g>
+<circle cx="842" cy="160" r="12" fill="#e53935" stroke="#000"/><circle cx="842" cy="195" r="12" fill="#43a047" stroke="#000"/>
+<g font-size="14" font-weight="bold"><text x="790" y="125">RED LED = FAULT (GPIO19)</text><text x="690" y="240">GREEN LED = NORMAL (GPIO18)</text><text x="640" y="272">NOISE button (GPIO4)</text></g>
+<rect x="730" y="285" width="60" height="60" rx="6" fill="#333"/><circle cx="760" cy="315" r="18" fill="#ffeb3b"/>
+<text x="800" y="320" font-size="12">injects a 30 ms glitch</text><text x="800" y="336" font-size="12">(INPUT_PULLUP, active LOW)</text>
+<text x="640" y="110" font-size="12" fill="#555">Serial Monitor 115200 baud</text>
+<text x="480" y="565" font-size="13" fill="#e53935" text-anchor="middle">3.3 V supply to both potentiometers</text>
+<text x="500" y="600" font-size="13" font-style="italic" text-anchor="middle">All grounds are common. All signals are 0-3.3 V. GPIO34/35 are input-only ADC1 pins (no Wi-Fi conflict).</text>
+</svg>
